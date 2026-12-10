@@ -1,3 +1,5 @@
+> **Read `MEMORY.md` first (added 2026-12-10).** It holds the owner's working rules and a log every agent adds to after each PR.
+
 # Critical Mass Forge — shared working record
 
 ## Working rules
